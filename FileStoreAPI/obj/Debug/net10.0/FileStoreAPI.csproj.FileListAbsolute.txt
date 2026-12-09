@@ -138,3 +138,4 @@ C:\Users\zavarkoz\Desktop\2026-2027\backend\FileStoreAPI\FileStoreAPI\obj\Debug\
 C:\Users\zavarkoz\Desktop\2026-2027\backend\FileStoreAPI\FileStoreAPI\obj\Debug\net10.0\FileStoreAPI.pdb
 C:\Users\zavarkoz\Desktop\2026-2027\backend\FileStoreAPI\FileStoreAPI\obj\Debug\net10.0\FileStoreAPI.genruntimeconfig.cache
 C:\Users\zavarkoz\Desktop\2026-2027\backend\FileStoreAPI\FileStoreAPI\obj\Debug\net10.0\ref\FileStoreAPI.dll
+C:\Users\zavarkoz\Desktop\2026-2027\backend\FileStoreAPI\FileStoreAPI\obj\Debug\net10.0\FileStoreAPI.sourcelink.json
